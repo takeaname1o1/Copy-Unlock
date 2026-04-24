@@ -2,7 +2,7 @@
 
 **Copy Unlock** is a powerful browser extension built with [WXT](https://wxt.dev/) that reinstates your digital freedom by bypassing restrictive website behaviors. It enables text selection, copying, pasting, and the right-click context menu on sites that try to block them.
 
-![Copy Unlock Banner](assets/unlock.svg)
+![Copy Unlock Banner](public/icon/unlock.svg)
 
 ## ✨ Features
 
@@ -48,8 +48,8 @@
 ## 📂 Project Structure
 
 - `entrypoints/content.ts`: The "Nuclear" unlock logic that runs on every page.
-- `entrypoints/popup/`: The user interface for toggling the extension state.
-- `assets/`: Icons and static assets.
+- `entrypoints/background.ts`: Handles the extension toggle logic and icon updates.
+- `public/icon/`: Icons and static assets.
 - `wxt.config.ts`: Main configuration for the extension and manifest.
 
 ## 📜 License
